@@ -1,0 +1,19 @@
+appId: com.davidmogbeyi.tribunal
+productName: Tribunal
+files:
+  - out/**
+  - package.json
+  # Everything the app needs is already bundled into out/.
+  - '!node_modules/**'
+mac:
+  category: public.app-category.productivity
+  icon: build/icon.png
+  target:
+    - target: dmg
+      arch: arm64
+  # Signed for this Mac only. Sharing the app needs a Developer ID and notarization.
+  identity: '-'
+  hardenedRuntime: false
+electronLanguages: [en]
+dmg:
+  artifactName: Tribunal-${version}-${arch}.dmg
